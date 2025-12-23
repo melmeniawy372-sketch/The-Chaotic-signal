@@ -1,0 +1,21 @@
+# PowerShell Commands for XOR Chaos Encryption Simulation
+# Using Icarus Verilog and GTKWave
+
+# Compile all modules and testbench
+iverilog -o chaos_sim tb.sv sender_top.sv receiver_top.sv Lorenz3D.v lfsr.v
+
+# Run simulation to generate VCD file
+vvp chaos_sim
+
+# Open waveform in GTKWave
+gtkwave wave.vcd
+
+# Key XOR Operations:
+# sender_top.sv line 45: wire [31:0] encrypted_data = prime_data ^ lorenz_x;
+# Similar XOR decryption in receiver module
+
+# System Overview:
+# - LFSR generates random data (prime_data)
+# - Lorenz3D generates chaos signal (lorenz_x) 
+# - XOR combines them for encryption
+# - Receiver decrypts using same XOR operation
