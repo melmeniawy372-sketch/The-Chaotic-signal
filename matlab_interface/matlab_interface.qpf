@@ -1,0 +1,15 @@
+/* Quartus Prime Version 18.1.0 Build 625 07/12/2018 SJ Lite Edition */
+/* Generated on Mon Dec 22 18:59:00 2025 */
+/* Quartus project file for MATLAB Interface on DE10 Board */
+
+QUARTUS_VERSION = "18.1"
+DATE = "December 22 2025"
+DAY = "Sunday"
+TIME = "18:59:00"
+
+DESIGN_NAME = "matlab_interface"
+DEVICE_FAMILY = "Cyclone V"
+DEVICE = "5CSEMA5F31C6"
+TOP_LEVEL_ENTITY = "de10_matlab_interface"
+
+PROJECT_REVISION = "matlab_interface"
